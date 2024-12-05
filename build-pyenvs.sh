@@ -35,20 +35,20 @@ main () {
             conda env create -f scripts/pyenvs/tf-cpu.yaml      
 
         elif [[ $menu_selection == "3" ]]; then
-            conda env create -f scripts/tf-gpu.yaml    
+            conda env create -f scripts/pyenvs/tf-gpu.yaml    
 
         elif [[ $menu_selection == "4" ]]; then
-            conda env create -f scripts/torch-cpu.yaml    
+            conda env create -f scripts/pyenvs/torch-cpu.yaml    
 
         elif [[ $menu_selection == "5" ]]; then
-            conda env create -f scripts/torch-gpu.yaml    
+            conda env create -f scripts/pyenvs/torch-gpu.yaml    
 
         elif [[ $menu_selection == "6" ]]; then
             conda activate general
             pip install -r scripts/pyenvs/requirements-general.txt
 
         elif [[ $menu_selection == "7" ]]; then
-            conda activate tf
+            conda activate tf-cpu
             pip install -r scripts/pyenvs/requirements-tf-cpu.txt
 
         elif [[ $menu_selection == "8" ]]; then
